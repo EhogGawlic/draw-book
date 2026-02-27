@@ -1,0 +1,61 @@
+html{
+  background-color: black;
+}
+#stage{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width:512px;
+  height:662px;
+  transform-origin: 0 0;
+  will-change: transform;
+  touch-action: none;
+}
+#canv, #fillCanv{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#fillCanv{
+  background-color: white;
+}
+#tbar{
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 75px;
+  width: 100%;
+  background-color: lightgray;
+}
+#clrpick{
+  position: absolute;
+  left: 0;
+  top: 75px;
+  width: 100px;
+  bottom: 0;
+  background-color: dimgray;
+}
+body {
+  overflow: hidden;
+}
+#scrollarea{
+  position: absolute;
+  top: 75px;
+  left: 100px;
+  right: 0;
+  bottom: 0;
+  overflow:hidden;
+}
+.cpbtn{
+  width: 30px;
+  height:30px;
+  margin:5px;
+  border: 2px solid darkgray;
+  border-radius: 100%;
+  cursor: pointer;
+}
+button img{
+  width: 20px;
+  height: 20px;
+}
